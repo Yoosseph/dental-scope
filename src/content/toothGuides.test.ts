@@ -50,6 +50,14 @@ describe('tooth nerve supply and identification guides', () => {
     for (const lang of LANGS) expect(CONTENT[lang]['incisive-nerve'].function, lang).toContain(premolar[lang]);
   });
 
+  it('cites a source that names the premolars for the incisive nerve', () => {
+    for (const lang of LANGS) {
+      const urls = CONTENT[lang]['incisive-nerve'].sources?.map((s) => s.url);
+      expect(urls, lang).toContain('https://www.ncbi.nlm.nih.gov/books/NBK570590/');
+      expect(urls, lang).not.toContain('https://www.ncbi.nlm.nih.gov/books/NBK507820/');
+    }
+  });
+
   it('gives the side rule for the way each arch is held', () => {
     expect(toothGuide('tooth:first-molar:mandibular', 'en')![1].rows[2].value).toContain('crown up');
     expect(toothGuide('tooth:central-incisor:maxillary', 'en')![1].rows[2].value).toContain('crown down with the lip side');
