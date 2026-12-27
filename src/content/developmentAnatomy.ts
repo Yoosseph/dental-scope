@@ -1,10 +1,11 @@
 import { DEVELOPMENT_TEETH, developmentContentKey } from '../anatomy/development.ts';
 import type { Lang } from '../i18n/lang.ts';
 import { DEVELOPMENT_TEXT } from '../i18n/development.ts';
+import { AAPD_GROWTH } from './eruptionReferences.ts';
 
 export const DEVELOPMENT_SOURCES = [
   { title: 'Bastir et al. · Craniofacial maturation (2006)', url: 'https://pubmed.ncbi.nlm.nih.gov/17062021/' },
-  { title: 'AAPD · Dental Growth and Development (2025)', url: 'https://www.aapd.org/globalassets/media/policies_guidelines/r_dentalgrowth25.pdf' },
+  AAPD_GROWTH,
   { title: 'StatPearls · Primary Dentition', url: 'https://www.ncbi.nlm.nih.gov/books/NBK573074/' },
   { title: 'StatPearls · Tooth Eruption', url: 'https://www.ncbi.nlm.nih.gov/books/NBK549878/' },
 ];
@@ -69,7 +70,7 @@ export function developmentAnatomy(lang: Lang, base: Record<string, Entry>): Rec
     const adult = base[`tooth:${t.type}:${t.arch}`];
     out[key] = t.dentition === 'primary'
       ? { summary: PRIMARY[lang][t.fdi % 10 - 1], location: ARCH_LOCATION[lang][t.arch], clinical: text.note, sources: DEVELOPMENT_SOURCES }
-      : { ...adult, location: ARCH_LOCATION[lang][t.arch], clinical: text.note, sources: [...(adult?.sources ?? []), ...DEVELOPMENT_SOURCES] };
+      : { ...adult, location: ARCH_LOCATION[lang][t.arch], clinical: text.note, sources: [...new Set([...(adult?.sources ?? []), ...DEVELOPMENT_SOURCES])] };
   }
   return out;
 }

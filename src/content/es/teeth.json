@@ -49,7 +49,7 @@
     "clinical": "La raíz mesiovestibular contiene con frecuencia un segundo conducto (MV2), que se pasa por alto con facilidad en el tratamiento de conductos. Sus raíces están muy próximas al suelo del seno maxilar.",
     "roots": "Tres (mesiovestibular, distovestibular y palatina)",
     "canals": "Tres o cuatro: es frecuente un segundo conducto mesiovestibular (MV2)",
-    "eruption": "Hacia los 6–7 años"
+    "eruption": "Hacia los 5,5–7 años"
   },
   "tooth:second-molar:maxillary": {
     "summary": "Un molar más pequeño por detrás del primer molar, con tres raíces que suelen estar más juntas.",
@@ -57,7 +57,7 @@
     "clinical": "Las raíces pueden estar parcialmente fusionadas; su relación con el seno maxilar tiene importancia clínica.",
     "roots": "Normalmente tres, a veces fusionadas",
     "canals": "Normalmente tres",
-    "eruption": "Hacia los 12–13 años"
+    "eruption": "Hacia los 12–14 años"
   },
   "tooth:third-molar:maxillary": {
     "summary": "La muela del juicio: el último diente de la arcada, con la forma de corona y de raíz más variable.",
@@ -65,7 +65,7 @@
     "clinical": "A menudo está incluido o parcialmente erupcionado; se extrae con frecuencia. En Dental Scope este diente es una aproximación derivada (véase la procedencia).",
     "roots": "Variables, a menudo fusionadas",
     "canals": "Variables",
-    "eruption": "Hacia los 17–21 años, si llega a erupcionar"
+    "eruption": "Hacia los 17–30 años, si llega a erupcionar"
   },
   "tooth:central-incisor:mandibular": {
     "summary": "El diente más pequeño de la dentición permanente: un incisivo estrecho y simétrico con una sola raíz aplanada en sentido mesiodistal.",
@@ -89,7 +89,7 @@
     "clinical": "En ocasiones presenta una raíz bifurcada.",
     "roots": "Una, en ocasiones bifurcada",
     "canals": "Normalmente uno",
-    "eruption": "Hacia los 9–10 años"
+    "eruption": "Hacia los 9–11 años"
   },
   "tooth:first-premolar:mandibular": {
     "summary": "Un premolar con una cúspide vestibular grande y una cúspide lingual pequeña, lo que le da un aspecto parecido al de un canino.",
@@ -105,7 +105,7 @@
     "clinical": "El agujero mentoniano suele situarse cerca de los ápices de los premolares inferiores, algo importante en cirugía y anestesia.",
     "roots": "Una",
     "canals": "Normalmente uno",
-    "eruption": "Hacia los 11–12 años"
+    "eruption": "Hacia los 11–13 años"
   },
   "tooth:first-molar:mandibular": {
     "summary": "El diente más grande de la mandíbula: cinco cúspides sobre una corona ancha y dos raíces bien separadas, mesial y distal.",
@@ -113,7 +113,7 @@
     "clinical": "Uno de los dientes que más se restauran y se tratan endodónticamente. La raíz mesial suele tener dos conductos (mesiovestibular y mesiolingual); la distal, uno, a veces dos.",
     "roots": "Dos (mesial y distal)",
     "canals": "Normalmente tres",
-    "eruption": "Hacia los 6–7 años"
+    "eruption": "Hacia los 5,5–7 años"
   },
   "tooth:second-molar:mandibular": {
     "summary": "Un molar de cuatro cúspides con dos raíces que suelen estar más juntas que las del primer molar.",
@@ -121,7 +121,7 @@
     "clinical": "Las raíces pueden converger o fusionarse; en algunas poblaciones aparecen conductos en forma de C.",
     "roots": "Dos, a veces fusionadas",
     "canals": "Normalmente tres",
-    "eruption": "Hacia los 11–13 años"
+    "eruption": "Hacia los 12–14 años"
   },
   "tooth:third-molar:mandibular": {
     "summary": "La muela del juicio inferior, muy variable en forma y posición.",
@@ -129,6 +129,6 @@
     "clinical": "Con frecuencia está incluida. Sus raíces pueden estar muy próximas al conducto dentario inferior, y el nervio lingual discurre aquí junto a la cortical lingual. En Dental Scope este diente es una aproximación derivada (véase la procedencia).",
     "roots": "Dos, a menudo fusionadas",
     "canals": "Variables",
-    "eruption": "Hacia los 17–21 años, si llega a erupcionar"
+    "eruption": "Hacia los 17–30 años, si llega a erupcionar"
   }
 }

@@ -32,7 +32,7 @@ The resolver (`src/content/content.ts`) tries the most specific key first and th
   // teeth only:
   "roots": "Two (mesial and distal)",
   "canals": "Usually three",
-  "eruption": "About 6–7 years"
+  "eruption": "About 5.5–7 years"
 }
 ```
 

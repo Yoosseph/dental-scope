@@ -49,7 +49,7 @@
     "clinical": "Die mesiobukkale Wurzel enthält häufig einen zweiten Kanal (MB2), der bei der Wurzelkanalbehandlung leicht übersehen wird. Die Wurzeln liegen nahe am Boden der Kieferhöhle.",
     "roots": "Drei (mesiobukkal, distobukkal, palatinal)",
     "canals": "Drei oder vier – ein zweiter mesiobukkaler Kanal (MB2) ist häufig vorhanden",
-    "eruption": "Etwa 6–7 Jahre"
+    "eruption": "Etwa 5,5–7 Jahre"
   },
   "tooth:second-molar:maxillary": {
     "summary": "Ein kleinerer Molar hinter dem ersten Molaren, dessen drei Wurzeln oft enger beieinander stehen.",
@@ -57,7 +57,7 @@
     "clinical": "Die Wurzeln können teilweise verschmolzen sein; die Lagebeziehung zur Kieferhöhle ist klinisch bedeutsam.",
     "roots": "Meist drei, manchmal verschmolzen",
     "canals": "Meist drei",
-    "eruption": "Etwa 12–13 Jahre"
+    "eruption": "Etwa 12–14 Jahre"
   },
   "tooth:third-molar:maxillary": {
     "summary": "Der Weisheitszahn – der letzte Zahn des Zahnbogens, mit der variabelsten Kronen- und Wurzelform.",
@@ -65,7 +65,7 @@
     "clinical": "Oft retiniert oder teilretiniert; wird häufig entfernt. In Dental Scope ist dieser Zahn eine abgeleitete Näherung (siehe Herkunft).",
     "roots": "Variabel, oft verschmolzen",
     "canals": "Variabel",
-    "eruption": "Etwa 17–21 Jahre, falls überhaupt"
+    "eruption": "Etwa 17–30 Jahre, falls überhaupt"
   },
   "tooth:central-incisor:mandibular": {
     "summary": "Der kleinste Zahn des bleibenden Gebisses: ein schmaler, symmetrischer Schneidezahn mit einer einzigen, mesiodistal abgeflachten Wurzel.",
@@ -89,7 +89,7 @@
     "clinical": "Hat gelegentlich eine gespaltene Wurzel.",
     "roots": "Eine, gelegentlich gespalten",
     "canals": "Meist einer",
-    "eruption": "Etwa 9–10 Jahre"
+    "eruption": "Etwa 9–11 Jahre"
   },
   "tooth:first-premolar:mandibular": {
     "summary": "Ein Prämolar mit großem bukkalem und kleinem lingualem Höcker, was ihm ein eckzahnähnliches Aussehen verleiht.",
@@ -105,7 +105,7 @@
     "clinical": "Das Foramen mentale liegt häufig nahe den Wurzelspitzen der unteren Prämolaren – wichtig für Chirurgie und Anästhesie.",
     "roots": "Eine",
     "canals": "Meist einer",
-    "eruption": "Etwa 11–12 Jahre"
+    "eruption": "Etwa 11–13 Jahre"
   },
   "tooth:first-molar:mandibular": {
     "summary": "Der größte Zahn des Unterkiefers: fünf Höcker auf einer breiten Krone und zwei deutlich getrennte Wurzeln, mesial und distal.",
@@ -113,7 +113,7 @@
     "clinical": "Gehört zu den am häufigsten restaurierten und wurzelkanalbehandelten Zähnen. Die mesiale Wurzel hat typischerweise zwei Kanäle (mesiobukkal und mesiolingual), die distale einen, manchmal zwei.",
     "roots": "Zwei (mesial und distal)",
     "canals": "Meist drei",
-    "eruption": "Etwa 6–7 Jahre"
+    "eruption": "Etwa 5,5–7 Jahre"
   },
   "tooth:second-molar:mandibular": {
     "summary": "Ein vierhöckeriger Molar mit zwei Wurzeln, die oft enger beieinander stehen als beim ersten Molaren.",
@@ -121,7 +121,7 @@
     "clinical": "Die Wurzeln können konvergieren oder verschmelzen; C-förmige Kanalsysteme kommen in manchen Bevölkerungsgruppen vor.",
     "roots": "Zwei, manchmal verschmolzen",
     "canals": "Meist drei",
-    "eruption": "Etwa 11–13 Jahre"
+    "eruption": "Etwa 12–14 Jahre"
   },
   "tooth:third-molar:mandibular": {
     "summary": "Der untere Weisheitszahn, in Form und Lage sehr variabel.",
@@ -129,6 +129,6 @@
     "clinical": "Häufig retiniert. Seine Wurzeln können nahe am Canalis mandibulae liegen, und der N. lingualis verläuft hier dicht an der lingualen Kortikalis. In Dental Scope ist dieser Zahn eine abgeleitete Näherung (siehe Herkunft).",
     "roots": "Zwei, oft verschmolzen",
     "canals": "Variabel",
-    "eruption": "Etwa 17–21 Jahre, falls überhaupt"
+    "eruption": "Etwa 17–30 Jahre, falls überhaupt"
   }
 }

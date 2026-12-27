@@ -19,7 +19,7 @@
     "roots": "Usually one root",
     "canals": "Usually one canal",
     "eruption": "About 8–9 years",
-    "anatomy": "The crown resembles a smaller central incisor: narrower, shorter and more rounded at both incisal angles, especially the distal one, which gives the incisal edge a curved outline. The lingual fossa is deeper and the marginal ridges and cingulum are more pronounced, and a lingual pit often lies where the fossa meets the cingulum. In some teeth a palatogingival (palatoradicular) groove runs from the cingulum down onto the root. The root is long in relation to the crown, slightly flattened mesiodistally, and often curves distally in its apical third. Of all permanent teeth, the maxillary lateral incisor varies most in form, from a full-sized incisor to a small peg-shaped crown, and it is also one of the teeth most often missing congenitally."
+    "anatomy": "The crown resembles a smaller central incisor: narrower, shorter and more rounded at both incisal angles, especially the distal one, which gives the incisal edge a curved outline. The lingual fossa is deeper and the marginal ridges and cingulum are more pronounced, and a lingual pit often lies where the fossa meets the cingulum. In some teeth a palatogingival (palatoradicular) groove runs from the cingulum down onto the root. The root is long in relation to the crown, slightly flattened mesiodistally, and often curves distally in its apical third. After the third molars, the maxillary lateral incisor is the permanent tooth that varies most in form, from a full-sized incisor to a small peg-shaped crown, and it is also one of the teeth most often missing congenitally."
   },
   "tooth:canine:maxillary": {
     "summary": "A long, single-cusped tooth at the corner of the arch. The maxillary canine usually has the longest root in the dentition.",
@@ -54,7 +54,7 @@
     "clinical": "The mesiobuccal root frequently contains a second canal (MB2), which is easily missed in root canal treatment. Its roots lie close to the floor of the maxillary sinus.",
     "roots": "Three (mesiobuccal, distobuccal, palatal)",
     "canals": "Three or four — a second mesiobuccal canal (MB2) is frequently present",
-    "eruption": "About 6–7 years",
+    "eruption": "About 5.5–7 years",
     "anatomy": "Seen from the occlusal side, the crown is rhomboid and wider buccopalatally than mesiodistally. Of its four main cusps, the mesiopalatal is the largest, followed by the mesiobuccal, distobuccal and the small distopalatal cusp. A prominent oblique ridge joins the mesiopalatal and distobuccal cusps and separates the central fossa from the distal fossa. Many teeth carry an extra cusp or tubercle on the palatal surface of the mesiopalatal cusp, the cusp of Carabelli. The three roots spread widely from a common root trunk: the palatal root is the longest, the mesiobuccal root is broad and usually curves distally, and the distobuccal root is the smallest. This tripod of roots gives the tooth strong anchorage, and the furcation between them is a key landmark in periodontal assessment."
   },
   "tooth:second-molar:maxillary": {
@@ -63,7 +63,7 @@
     "clinical": "Roots may be partly fused; relationship to the maxillary sinus is clinically relevant.",
     "roots": "Usually three, sometimes fused",
     "canals": "Usually three",
-    "eruption": "About 12–13 years",
+    "eruption": "About 12–14 years",
     "anatomy": "The crown is smaller than that of the first molar and more varied. The distopalatal cusp is reduced and in many teeth absent, which gives a heart-shaped, three-cusped occlusal outline; when present, the four-cusp form resembles a smaller first molar. The oblique ridge is less prominent, and the cusp of Carabelli is rare. The three roots, mesiobuccal, distobuccal and palatal, are shorter, less divergent and more inclined toward the distal than those of the first molar, and two or all three are sometimes fused. The palatal canal is usually the widest, and a second mesiobuccal canal is found less often than in the first molar. Like the first molar, its root apices often lie close to the floor of the maxillary sinus, which matters in extraction and implant planning."
   },
   "tooth:third-molar:maxillary": {
@@ -72,8 +72,8 @@
     "clinical": "Often impacted or partially erupted; frequently extracted. In Dental Scope this tooth is a derived approximation (see provenance).",
     "roots": "Variable, often fused",
     "canals": "Variable",
-    "eruption": "About 17–21 years, if at all",
-    "anatomy": "The crown is the smallest and least predictable of the maxillary molars. The most common form has three cusps in a heart-shaped outline, with a poorly developed or missing distopalatal cusp and an occlusal surface full of supplemental grooves. The crown is short cervico-occlusally and tapers toward the palatal side. The roots are short and usually fused into a single conical mass that curves distally, although separate roots also occur. The crown begins to calcify in late childhood and eruption, when it happens, is in the late teens or early twenties. Third molars are the teeth most often missing congenitally, and maxillary third molars that do form may stay impacted high in the tuberosity, often tilted distally or buccally."
+    "eruption": "About 17–30 years, if at all",
+    "anatomy": "The crown is the smallest and least predictable of the maxillary molars. The most common form has three cusps in a heart-shaped outline, with a poorly developed or missing distopalatal cusp and an occlusal surface full of supplemental grooves. The crown is short cervico-occlusally and tapers toward the palatal side. The roots are short and usually fused into a single conical mass that curves distally, although separate roots also occur. The crown begins to calcify in late childhood and eruption, when it happens, is usually in the late teens or early twenties, but it can come later. Third molars are the teeth most often missing congenitally, and maxillary third molars that do form may stay impacted high in the tuberosity, often tilted distally or buccally."
   },
   "tooth:central-incisor:mandibular": {
     "summary": "The smallest tooth of the permanent dentition: a narrow, symmetrical incisor with a single root that is flattened mesiodistally.",
@@ -99,7 +99,7 @@
     "clinical": "Occasionally has a bifurcated root.",
     "roots": "One, occasionally bifurcated",
     "canals": "Usually one",
-    "eruption": "About 9–10 years",
+    "eruption": "About 9–11 years",
     "anatomy": "The crown is long and narrower mesiodistally than the maxillary canine's. Its mesial outline runs almost in a straight line with the mesial surface of the root, and the cusp tip sits close to the centre or slightly mesial, with a short mesial and a longer distal cusp ridge. The cusp is less sharp than the maxillary canine's and often worn flat. The lingual surface is smoother, with a lower, smaller cingulum and less pronounced ridges. The root is long, wide labiolingually and grooved on its proximal sides; in a small proportion of teeth it divides into labial and lingual roots near the apex, each with its own canal. The mandibular canine's long root and strong bone support explain why it is often among the last teeth retained in older adults."
   },
   "tooth:first-premolar:mandibular": {
@@ -117,7 +117,7 @@
     "clinical": "The mental foramen commonly lies near the apices of the mandibular premolars — relevant to surgery and anaesthesia.",
     "roots": "One",
     "canals": "Usually one",
-    "eruption": "About 11–12 years",
+    "eruption": "About 11–13 years",
     "anatomy": "The crown occurs in two main forms. The more common three-cusp form has one buccal and two lingual cusps, the mesiolingual larger than the distolingual, with a Y-shaped groove pattern on the occlusal surface. The two-cusp form has a single lingual cusp and an H- or U-shaped groove pattern. Either way the lingual part of the crown is much better developed than in the first premolar, and the crown looks more square from the occlusal side, with cusps closer in height. The single root is larger and longer than the first premolar's and usually carries one canal. Congenital absence of this tooth is among the most common in the permanent dentition, often discovered when a primary second molar is retained. Its apex is a common landmark for locating the mental foramen on radiographs."
   },
   "tooth:first-molar:mandibular": {
@@ -126,7 +126,7 @@
     "clinical": "Among the teeth most often restored and treated endodontically. The mesial root typically carries two canals (mesiobuccal and mesiolingual); the distal root one, sometimes two.",
     "roots": "Two (mesial and distal)",
     "canals": "Usually three",
-    "eruption": "About 6–7 years",
+    "eruption": "About 5.5–7 years",
     "anatomy": "The crown is wider mesiodistally than buccolingually and has five cusps: three on the buccal side (mesiobuccal, distobuccal and distal) and two on the lingual side (mesiolingual and distolingual), which are slightly higher. The mesiobuccal and distobuccal grooves separate the buccal cusps, and a lingual groove runs between the lingual cusps. Two roots, mesial and distal, spring from a short root trunk and are well separated, which makes the furcation accessible to both disease and cleaning. The mesial root is broad buccolingually and curves distally, typically holding two canals; the distal root is straighter and holds one wide canal or, less often, two. In some populations a third, distolingual root (radix entomolaris) is common. As the first permanent tooth to erupt, it is often mistaken for a primary tooth by parents."
   },
   "tooth:second-molar:mandibular": {
@@ -135,7 +135,7 @@
     "clinical": "Roots may converge or fuse; C-shaped canal configurations occur in some populations.",
     "roots": "Two, sometimes fused",
     "canals": "Usually three",
-    "eruption": "About 11–13 years",
+    "eruption": "About 12–14 years",
     "anatomy": "The crown is smaller and more rectangular than that of the first molar and usually has four cusps of nearly equal size: mesiobuccal, distobuccal, mesiolingual and distolingual. A buccal and a lingual groove cross the central groove at right angles, forming a characteristic cross-shaped (plus-sign) pattern that distinguishes it from the first molar. There is no distal cusp, and the crown is often slightly shorter. The two roots, mesial and distal, are closer together, more parallel and more inclined toward the distal than those of the first molar, and they sometimes fuse. When fused, the canals may form a C-shaped configuration, especially common in East Asian populations, which complicates cleaning and filling. The tooth erupts around age 12, which is why it is sometimes called the twelve-year molar."
   },
   "tooth:third-molar:mandibular": {
@@ -144,7 +144,7 @@
     "clinical": "Frequently impacted. Its roots may lie close to the inferior alveolar canal, and the lingual nerve runs close to the lingual plate here. In Dental Scope this tooth is a derived approximation (see provenance).",
     "roots": "Two, often fused",
     "canals": "Variable",
-    "eruption": "About 17–21 years, if at all",
+    "eruption": "About 17–30 years, if at all",
     "anatomy": "The crown varies more than any other mandibular tooth. It may resemble a first molar with five cusps or a second molar with four, and the occlusal surface is often crowded with supplemental grooves. The roots are usually shorter than those of the other molars, frequently fused and curved toward the distal. The position in the jaw matters as much as the form: when there is too little space behind the second molar, the tooth may stay impacted, most often tilted mesially, but also vertically, horizontally or distally. Its roots can lie very close to or even around the inferior alveolar canal, and the lingual nerve may run just beneath the thin lingual plate beside it. That is why careful radiographic assessment comes before surgical removal."
   }
 }
