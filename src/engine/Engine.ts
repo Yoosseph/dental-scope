@@ -486,6 +486,9 @@ export class Engine {
     // tooth's shell for its tissues, so visibility and the board pack must follow.
     const quizCutMoved = s.mode === 'quiz' && s.clip.enabled && s.selectedId !== p.selectedId;
     if (s.mode !== p.mode) this.hideHoverInfo();
+    // The board needs the adult teeth right away (Quiz can start from a growth stage), but they
+    // stay hidden while the last growth step plays, and its end would move the camera off the board.
+    if (s.explodePhase === 2 && p.explodePhase !== 2 && !s.developmentStage && this.developmentScene.active) this.developmentScene.finishTransition();
     if (visChanged || quizCutMoved) this.refreshVisibility();
     if (s.jawOpening !== p.jawOpening && !s.jawPlaying) this.jawCur = s.jawOpening;
     if (s.jawPlaying && !p.jawPlaying) {
