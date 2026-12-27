@@ -191,6 +191,8 @@ let orbitBeforeTooth: OrbitMode | null = null;
 let adultSceneBeforeDevelopment: Partial<AppState> | null = null;
 /** Explore scene to restore when Quiz mode is left (see `enterQuiz`/`exitQuiz`). */
 let quizSceneBefore: Partial<AppState> | null = null;
+/** `orbitBeforeTooth` of a tooth that was open when Quiz mode started; the quiz returns to that tooth. */
+let quizOrbitBeforeTooth: OrbitMode | null = null;
 
 export const actions = {
   applyStudyPreset(id: string) {
@@ -258,6 +260,7 @@ export const actions = {
     orbitBeforeTooth = null;
     adultSceneBeforeDevelopment = null;
     quizSceneBefore = null;
+    quizOrbitBeforeTooth = null;
     clearSavedQuiz();
     setState((s) => ({ ...initialState, ready: s.ready, loading: s.loading, error: s.error, theme: s.theme, lang: s.lang, quizNewSeen: s.quizNewSeen, guideRunId: s.guideRunId, resetId: s.resetId + 1 }));
     persist(PREF.numbering, initialState.numbering);
@@ -291,13 +294,21 @@ export const actions = {
         next['permanent-teeth'] = 'on';
         if (id === 'root-canals') next['dental-pulp'] = 'on';
       }
-      return { categories: next };
+      return {
+        categories: next, passageIds: [], hidden: {}, ghosted: {},
+        // inside a tooth the isolation is the tooth view itself
+        ...(s.dissectFdi === null ? { isolateId: null, isolateContext: false } : {}),
+      };
     });
   },
   hide(id: string) {
     setState((s) => {
       const hidden = { ...s.hidden, [id]: true as const };
-      return { hidden, selectedId: s.selectedId === id ? null : s.selectedId };
+      return {
+        hidden, selectedId: s.selectedId === id ? null : s.selectedId,
+        // hiding the isolated structure would leave an empty scene (inside a tooth its surroundings stay visible)
+        ...(s.isolateId === id && s.dissectFdi === null ? { isolateId: null, isolateContext: false } : {}),
+      };
     });
   },
   unhide(id: string) {
@@ -436,11 +447,13 @@ export const actions = {
   },
   /** Enter Quiz mode: snapshot the explorer scene, then lay the 32 teeth out on the board. */
   enterQuiz() {
+    if (getState().mode === 'quiz') return;
+    // leaving a development stage brings the adult scene back, so it must come before the snapshot
+    if (getState().developmentStage) actions.setDevelopmentStage(null);
     const s = getState();
-    if (s.mode === 'quiz') return;
-    if (s.dissectFdi !== null) actions.exitDissect();
-    if (s.developmentStage) actions.setDevelopmentStage(null);
     quizSceneBefore = quizSceneSnapshot(s);
+    quizOrbitBeforeTooth = orbitBeforeTooth;
+    if (s.dissectFdi !== null) actions.exitDissect();
     actions.dismissQuizNew();
     setState((st) => ({
       ...clearSceneTools(st),
@@ -463,6 +476,8 @@ export const actions = {
     if (getState().mode !== 'quiz') return;
     const restore = quizSceneBefore ?? {};
     quizSceneBefore = null;
+    orbitBeforeTooth = quizOrbitBeforeTooth;
+    quizOrbitBeforeTooth = null;
     setState((st) => ({ ...clearSceneTools(st), mode: 'explore', ...restore }));
   },
   setQuizBoardOrder(quizBoardOrder: number[] | null) {

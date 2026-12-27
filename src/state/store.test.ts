@@ -1,5 +1,9 @@
 import { beforeEach, describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { Registry } from '../anatomy/registry';
+import type { Manifest } from '../anatomy/types';
 import { actions, getState, initialState, setState } from './store';
+import { resolveMesh } from './visibility';
 
 describe('orbit mode inside a tooth', () => {
   beforeEach(() => setState({ ...initialState }));
@@ -109,6 +113,36 @@ describe('quiz mode transitions', () => {
     expect(getState()).toMatchObject({ mode: 'explore', dissectFdi: null, developmentStage: null });
   });
 
+  it('restores the adult scene when the quiz is entered from a development stage', () => {
+    setState({ hidden: { maxilla: true }, explode: 0.5, labels: true });
+    actions.setCategory('muscles', 'on');
+    const categories = getState().categories;
+    actions.setDevelopmentStage('primary');
+    actions.enterQuiz();
+    actions.exitQuiz();
+    expect(getState()).toMatchObject({
+      mode: 'explore', developmentStage: null, hidden: { maxilla: true }, explode: 0.5, labels: true, categories,
+    });
+  });
+
+  it('returns to the open tooth after the quiz, then to the orbit used before that tooth', () => {
+    actions.enterDissect(36);
+    actions.enterQuiz();
+    actions.exitQuiz();
+    expect(getState()).toMatchObject({ mode: 'explore', dissectFdi: 36, orbitMode: 'free' });
+    actions.exitDissect();
+    expect(getState().orbitMode).toBe('fixed');
+  });
+
+  it('keeps an orbit the user picked inside the tooth across the quiz', () => {
+    actions.enterDissect(36);
+    actions.setOrbitMode('free');
+    actions.enterQuiz();
+    actions.exitQuiz();
+    actions.exitDissect();
+    expect(getState().orbitMode).toBe('free');
+  });
+
   it('keeps the mobile sheet closed while picking answers in the quiz', () => {
     actions.enterQuiz();
     actions.select('tooth-16');
@@ -152,5 +186,50 @@ describe('quiz mode transitions', () => {
     actions.setSurfaceFeatures(true);
     actions.exitQuiz();
     expect(getState().surfaceFeatures).toBe(true);
+  });
+});
+
+describe('isolation and hiding', () => {
+  const registry = new Registry(JSON.parse(readFileSync('public/models/manifest.json', 'utf8')) as Manifest);
+  const visible = () => [...registry.meshOwner.keys()].filter((key) => resolveMesh(key, { registry, state: getState(), loadedTeeth: new Set() }) !== 'off');
+
+  beforeEach(() => actions.resetAll());
+
+  it('shows the rest of the scene again when the isolated structure is hidden', () => {
+    actions.isolate('tooth-36');
+    expect(visible()).toEqual(['tooth-36']);
+    actions.hide('tooth-36');
+    expect(getState()).toMatchObject({ isolateId: null, isolateContext: false, hidden: { 'tooth-36': true } });
+    expect(visible()).toContain('tooth-37');
+    expect(visible()).not.toContain('tooth-36');
+  });
+
+  it('stays isolated when a different structure is hidden', () => {
+    actions.isolate('tooth-36');
+    actions.hide('tooth-37');
+    expect(getState().isolateId).toBe('tooth-36');
+  });
+
+  it('stays in the tooth view when the open tooth is hidden', () => {
+    actions.enterDissect(36);
+    actions.hide('tooth-36');
+    expect(getState()).toMatchObject({ dissectFdi: 36, isolateId: 'tooth-36', isolateContext: true });
+  });
+
+  it('shows the whole layer when "show only" is used while something else is isolated or hidden', () => {
+    actions.showOnlyCategory('muscles');
+    const muscles = visible();
+    expect(muscles.length).toBeGreaterThan(0);
+    actions.resetVisibility();
+    actions.hide(registry.meshOwner.get(muscles[0])!);
+    actions.isolate('tooth-36');
+    actions.showOnlyCategory('muscles');
+    expect(visible()).toEqual(muscles);
+  });
+
+  it('keeps the tooth view when "show only" is used inside a tooth', () => {
+    actions.enterDissect(36);
+    actions.showOnlyCategory('dental-pulp');
+    expect(getState()).toMatchObject({ dissectFdi: 36, isolateId: 'tooth-36', isolateContext: true });
   });
 });
