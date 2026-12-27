@@ -291,7 +291,11 @@
   },
   "incisive-nerve": {
     "summary": "Die Fortsetzung des N. alveolaris inferior im Knochen, vor dem Foramen mentale.",
-    "function": "Sensible Versorgung des unteren Eckzahns und der unteren Schneidezähne.",
+    "function": "Sensible Versorgung der unteren Prämolaren, des unteren Eckzahns und der unteren Schneidezähne.",
+    "sources": [
+      { "title": "StatPearls: Mandibular Nerve", "url": "https://www.ncbi.nlm.nih.gov/books/NBK507820/" },
+      { "title": "Nist et al. 1992: Incisive nerve block and combination blocks", "url": "https://pubmed.ncbi.nlm.nih.gov/9796516/" }
+    ],
     "related": [
       "inferior-alveolar-nerve"
     ]

@@ -5,7 +5,7 @@ import { Registry } from '../anatomy/registry';
 import type { Manifest } from '../anatomy/types';
 import { LANGS } from '../i18n/lang';
 import { CONTENT, resolveContent } from './content';
-import { GUIDE_LABELS, toothGuide } from './toothGuides';
+import { GUIDE_LABELS, toothGuide, toothGuideSources } from './toothGuides';
 
 const manifest = JSON.parse(readFileSync('public/models/manifest.json', 'utf8')) as Manifest;
 const registry = new Registry(manifest);
@@ -29,6 +29,25 @@ describe('tooth nerve supply and identification guides', () => {
   it('names the palatal gum in the upper arch and the tongue side gum in the lower arch', () => {
     expect(toothGuide('tooth:first-molar:maxillary', 'en')![0].rows[2].label).toBe(GUIDE_LABELS.en.palatal);
     expect(toothGuide('tooth:first-molar:mandibular', 'en')![0].rows[2].label).toBe(GUIDE_LABELS.en.lingual);
+  });
+
+  it('offers the incisive block for the lower premolars, but marks its limits for the lateral incisor and canine', () => {
+    const numbing = (type: string) => toothGuide(`tooth:${type}:mandibular`, 'en')![0].rows[3].value;
+    for (const premolar of ['first-premolar', 'second-premolar']) expect(numbing(premolar)).toContain('or an incisive block');
+    expect(numbing('lateral-incisor')).toContain('incisive block at the mental foramen alone is unreliable');
+    expect(numbing('canine')).toContain('incisive block at the mental foramen alone is less predictable');
+  });
+
+  it('cites the incisive block trials on every tooth whose text mentions the block', () => {
+    for (const type of ['lateral-incisor', 'canine', 'first-premolar', 'second-premolar']) {
+      const urls = toothGuideSources(`tooth:${type}:mandibular`).map((s) => s.url);
+      for (const pmid of ['9796516', '20171359']) expect(urls, type).toContain(`https://pubmed.ncbi.nlm.nih.gov/${pmid}/`);
+    }
+  });
+
+  it('gives the incisive nerve the same territory as the premolar guides', () => {
+    const premolar = { en: 'premolars', sv: 'premolarer', de: 'Prämolaren', es: 'premolares', la: 'premolaribus' };
+    for (const lang of LANGS) expect(CONTENT[lang]['incisive-nerve'].function, lang).toContain(premolar[lang]);
   });
 
   it('gives the side rule for the way each arch is held', () => {

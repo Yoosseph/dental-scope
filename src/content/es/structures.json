@@ -291,7 +291,11 @@
   },
   "incisive-nerve": {
     "summary": "La continuación del nervio alveolar inferior dentro del hueso, por delante del agujero mentoniano.",
-    "function": "Sensibilidad del canino y los incisivos inferiores.",
+    "function": "Sensibilidad de los premolares, el canino y los incisivos inferiores.",
+    "sources": [
+      { "title": "StatPearls: Mandibular Nerve", "url": "https://www.ncbi.nlm.nih.gov/books/NBK507820/" },
+      { "title": "Nist et al. 1992: Incisive nerve block and combination blocks", "url": "https://pubmed.ncbi.nlm.nih.gov/9796516/" }
+    ],
     "related": [
       "inferior-alveolar-nerve"
     ]

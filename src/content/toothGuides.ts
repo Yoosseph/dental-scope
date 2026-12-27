@@ -45,10 +45,14 @@ const MOLAR_INJECTION = pubmed('Loetscher et al. 1988: Anesthesia of the maxilla
 const MSA = pubmed('Heasman 1984: Clinical anatomy of the superior alveolar nerves', '6239647');
 const CROSSOVER = pubmed('Rood 1977: Causes of failure of mandibular analgesia', '268219');
 const INCISOR_INFILTRATION = pubmed('Jaber et al. 2010: Infiltration for mandibular incisors', '20953168');
+const INCISIVE_BLOCK = pubmed('Nist et al. 1992: Incisive nerve block and combination blocks', '9796516');
+const INCISIVE_BLOCK_ARTICAINE = pubmed('Batista da Silva et al. 2010: Articaine and lidocaine for incisive/mental nerve block', '20171359');
 const UPPER_SOURCES = [ALVEOLAR, NASOPALATINE, TECHNIQUES, DENTITION];
 const UPPER_PREMOLAR_SOURCES = [ALVEOLAR, MSA, NASOPALATINE, TECHNIQUES, DENTITION];
 const LOWER_INCISOR_SOURCES = [DENTITION, CROSSOVER, INCISOR_INFILTRATION, IANB, MANDIBULAR];
-const LOWER_SOURCES = [DENTITION, IANB, MANDIBULAR];
+/** Teeth whose numbing text mentions the incisive block: it works for the premolars, less so further forward. */
+const LOWER_LATERAL_SOURCES = [...LOWER_INCISOR_SOURCES, INCISIVE_BLOCK, INCISIVE_BLOCK_ARTICAINE];
+const LOWER_SOURCES = [DENTITION, IANB, MANDIBULAR, INCISIVE_BLOCK, INCISIVE_BLOCK_ARTICAINE];
 const LOWER_MOLAR_SOURCES = [MANDIBULAR, IANB, DENTITION];
 
 /**
@@ -493,11 +497,11 @@ const GUIDES: Record<`${ToothType}:${Arch}`, Guide> = {
       facial: MENTAL,
       oral: LINGUAL,
       numbing: [
-        'An inferior alveolar block or an incisive block at the mental foramen; local infiltration is also used for these teeth.',
-        'Mandibularblockad eller incisivusblockad vid foramen mentale; infiltrationsanestesi används också för dessa tänder.',
-        'Leitungsanästhesie des N. alveolaris inferior oder Blockade des N. incisivus am Foramen mentale; auch eine Infiltrationsanästhesie wird hier genutzt.',
-        'Bloqueo del nervio alveolar inferior o bloqueo incisivo en el agujero mentoniano; también se usa anestesia infiltrativa en estos dientes.',
-        'Anaesthesia nervi alveolaris inferioris vel nervi incisivi ad foramen mentale; anaesthesia infiltrativa quoque adhibetur.',
+        'An inferior alveolar block or local infiltration; an incisive block at the mental foramen alone is unreliable for this tooth.',
+        'Mandibularblockad eller infiltrationsanestesi; enbart en incisivusblockad vid foramen mentale är inte tillförlitlig för den här tanden.',
+        'Leitungsanästhesie des N. alveolaris inferior oder Infiltrationsanästhesie; eine alleinige Blockade des N. incisivus am Foramen mentale ist bei diesem Zahn unzuverlässig.',
+        'Bloqueo del nervio alveolar inferior o anestesia infiltrativa; el bloqueo incisivo en el agujero mentoniano por sí solo no es fiable en este diente.',
+        'Anaesthesia nervi alveolaris inferioris vel anaesthesia infiltrativa; sola anaesthesia nervi incisivi ad foramen mentale in hoc dente parum certa est.',
       ],
     },
     identify: {
@@ -517,7 +521,7 @@ const GUIDES: Record<`${ToothType}:${Arch}`, Guide> = {
         'Margo incisalis secundum curvaturam arcus distolingualiter tortus est, cingulum distaliter a medio iacet, angulus distalis rotundior est.',
       ],
     },
-    sources: LOWER_INCISOR_SOURCES,
+    sources: LOWER_LATERAL_SOURCES,
   },
   'canine:mandibular': {
     nerves: {
@@ -525,11 +529,11 @@ const GUIDES: Record<`${ToothType}:${Arch}`, Guide> = {
       facial: MENTAL,
       oral: LINGUAL,
       numbing: [
-        'An inferior alveolar block, or an incisive block at the mental foramen, which also reaches the premolars and incisors on that side.',
-        'Mandibularblockad, eller incisivusblockad vid foramen mentale som även når premolarerna och incisiverna på samma sida.',
-        'Leitungsanästhesie des N. alveolaris inferior oder Blockade des N. incisivus am Foramen mentale, die auch Prämolaren und Schneidezähne derselben Seite erfasst.',
-        'Bloqueo del nervio alveolar inferior, o bloqueo incisivo en el agujero mentoniano, que también alcanza los premolares e incisivos de ese lado.',
-        'Anaesthesia nervi alveolaris inferioris, vel nervi incisivi ad foramen mentale, quae etiam premolares et incisivos eiusdem lateris attingit.',
+        'An inferior alveolar block; an incisive block at the mental foramen alone is less predictable here than for the premolars.',
+        'Mandibularblockad; enbart en incisivusblockad vid foramen mentale är mindre förutsägbar här än för premolarerna.',
+        'Leitungsanästhesie des N. alveolaris inferior; eine alleinige Blockade des N. incisivus am Foramen mentale ist hier weniger vorhersagbar als bei den Prämolaren.',
+        'Bloqueo del nervio alveolar inferior; el bloqueo incisivo en el agujero mentoniano por sí solo es menos predecible aquí que en los premolares.',
+        'Anaesthesia nervi alveolaris inferioris; sola anaesthesia nervi incisivi ad foramen mentale hic minus certa est quam in premolaribus.',
       ],
     },
     identify: {
