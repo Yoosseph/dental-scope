@@ -63,6 +63,34 @@ test('Back leaves the quiz instead of selecting a tooth from history', async ({ 
   await expect(page.locator('.ds-quiz')).toHaveCount(0);
 });
 
+test.describe('with animations', () => {
+  // the other tests run with reduced motion, which skips the growth animation
+  test.use({ reducedMotion: 'no-preference' });
+
+  test('the board shows its teeth when the quiz starts from a growth stage', async ({ page }, testInfo) => {
+    test.skip(testInfo.project.name === 'phone', 'same engine path as desktop');
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Open primary dentition', exact: true }).click();
+    await expect(page.locator('.ds-development-panel')).toBeVisible();
+    await page.locator('.ds-mode-switch button:visible, .ds-mobile-mode:visible').filter({ hasText: /^\s*Quiz\s*$/ }).first().click();
+    await expect(page.locator('.ds-quiz')).toBeVisible();
+
+    // the cursor only turns into a pointer over a drawn tooth; hovering, unlike a click,
+    // leaves the camera move that frames the board alone
+    const canvas = page.locator('.ds-stage canvas');
+    const box = (await canvas.boundingBox())!;
+    await expect(async () => {
+      let hits = 0;
+      for (const y of [0.38, 0.52, 0.66]) for (const x of [0.54, 0.6, 0.66, 0.72]) {
+        await page.mouse.move(box.x + box.width * x, box.y + box.height * y);
+        await page.waitForTimeout(250);
+        if (await canvas.evaluate((el: HTMLElement) => el.style.cursor) === 'pointer') hits++;
+      }
+      expect(hits).toBeGreaterThan(3);
+    }).toPass({ timeout: 60_000, intervals: [2_000] });
+  });
+});
+
 test('the quiz layout keeps the title, prompt and controls clear of each other', async ({ page }, testInfo) => {
   await enterQuiz(page);
   await page.getByLabel('Or pick by board position').selectOption({ index: 1 });
