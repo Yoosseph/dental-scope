@@ -291,7 +291,11 @@
   },
   "incisive-nerve": {
     "summary": "Fortsättningen av n. alveolaris inferior inne i benet, framför foramen mentale.",
-    "function": "Känsel till underkäkens hörntand och incisiver.",
+    "function": "Känsel till underkäkens premolarer, hörntand och incisiver.",
+    "sources": [
+      { "title": "StatPearls: Permanent Dentition", "url": "https://www.ncbi.nlm.nih.gov/books/NBK570590/" },
+      { "title": "Nist et al. 1992: Incisive nerve block and combination blocks", "url": "https://pubmed.ncbi.nlm.nih.gov/9796516/" }
+    ],
     "related": [
       "inferior-alveolar-nerve"
     ]
