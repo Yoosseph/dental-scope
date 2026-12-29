@@ -18,6 +18,7 @@ import { feedbackAnatomy } from './feedbackAnatomy.ts';
 import { supportingAnatomy } from './supportingAnatomy.ts';
 import { developmentAnatomy } from './developmentAnatomy.ts';
 import { developmentContentKey } from '../anatomy/development.ts';
+import { eruptionReferences } from './eruptionReferences.ts';
 import { VESSEL_REFERENCES } from './vesselReferences.ts';
 import { paranasalContent } from '../anatomy/paranasal.ts';
 import { surfaceFeatureContent } from '../anatomy/surfaceFeatures.ts';
@@ -56,6 +57,11 @@ const db = (t: unknown, s: unknown, lang: Lang): Record<string, RawEntry> => {
   const base = { ...(t as Record<string, RawEntry>), ...(s as Record<string, RawEntry>) };
   for (const [key, entry] of Object.entries(feedbackAnatomy(lang))) base[key] = { ...base[key], ...entry };
   for (const [key, entry] of Object.entries(supportingAnatomy(lang))) base[key] = { ...base[key], ...entry };
+  // before the growth view, whose permanent teeth inherit the adult sources
+  for (const [key, entry] of Object.entries(base)) {
+    const added = eruptionReferences(key);
+    if (added.length) base[key] = { ...entry, sources: [...entry.sources ?? [], ...added] };
+  }
   Object.assign(base, developmentAnatomy(lang, base));
   Object.assign(base, surfaceFeatureContent(lang));
   for (const [key, entry] of Object.entries(paranasalContent(lang))) base[key] = { ...base[key], ...entry };

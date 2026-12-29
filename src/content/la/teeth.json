@@ -49,7 +49,7 @@
     "clinical": "Radix mesiobuccalis saepe secundum canalem (MB2) continet, qui in curatione canalium facile praetermittitur. Radices fundo sinus maxillaris proximae sunt.",
     "roots": "Tres (mesiobuccalis, distobuccalis, palatinalis)",
     "canals": "Tres vel quattuor: secundus canalis mesiobuccalis (MB2) saepe adest",
-    "eruption": "Circa annum 6–7"
+    "eruption": "Circa annum 5,5–7"
   },
   "tooth:second-molar:maxillary": {
     "summary": "Molaris minor post primum molarem, tribus radicibus saepe propius iunctis.",
@@ -57,7 +57,7 @@
     "clinical": "Radices partim coalescere possunt; relatio ad sinum maxillarem clinice magni momenti est.",
     "roots": "Plerumque tres, interdum coalitae",
     "canals": "Plerumque tres",
-    "eruption": "Circa annum 12–13"
+    "eruption": "Circa annum 12–14"
   },
   "tooth:third-molar:maxillary": {
     "summary": "Dens serotinus (sapientiae): ultimus dens arcus, forma coronae et radicum maxime varia.",
@@ -65,7 +65,7 @@
     "clinical": "Saepe retentus aut ex parte eruptus; saepe extrahitur. In Dental Scope hic dens approximatio derivata est (vide originem).",
     "roots": "Variae, saepe coalitae",
     "canals": "Varii",
-    "eruption": "Circa annum 17–21, si omnino erumpit"
+    "eruption": "Circa annum 17–30, si omnino erumpit"
   },
   "tooth:central-incisor:mandibular": {
     "summary": "Dens minimus dentitionis permanentis: incisivus angustus et symmetricus, una radice mesiodistaliter compressa.",
@@ -89,7 +89,7 @@
     "clinical": "Interdum radicem bifurcatam habet.",
     "roots": "Una, interdum bifurcata",
     "canals": "Plerumque unus",
-    "eruption": "Circa annum 9–10"
+    "eruption": "Circa annum 9–11"
   },
   "tooth:first-premolar:mandibular": {
     "summary": "Premolaris cuspide buccali magna et cuspide linguali parva, unde canino similis videtur.",
@@ -105,7 +105,7 @@
     "clinical": "Foramen mentale plerumque prope apices premolarium mandibularium iacet, quod ad chirurgiam et anaesthesiam pertinet.",
     "roots": "Una",
     "canals": "Plerumque unus",
-    "eruption": "Circa annum 11–12"
+    "eruption": "Circa annum 11–13"
   },
   "tooth:first-molar:mandibular": {
     "summary": "Dens maximus mandibulae: quinque cuspides in corona lata et duae radices bene separatae, mesialis et distalis.",
@@ -113,7 +113,7 @@
     "clinical": "Inter dentes saepissime restitutos et endodontice curatos. Radix mesialis plerumque duos canales (mesiobuccalem et mesiolingualem) habet, distalis unum, interdum duos.",
     "roots": "Duae (mesialis et distalis)",
     "canals": "Plerumque tres",
-    "eruption": "Circa annum 6–7"
+    "eruption": "Circa annum 5,5–7"
   },
   "tooth:second-molar:mandibular": {
     "summary": "Molaris quattuor cuspidum duabus radicibus, quae saepe propius iunctae sunt quam in primo molari.",
@@ -121,7 +121,7 @@
     "clinical": "Radices convergere aut coalescere possunt; in quibusdam populis canales formae C inveniuntur.",
     "roots": "Duae, interdum coalitae",
     "canals": "Plerumque tres",
-    "eruption": "Circa annum 11–13"
+    "eruption": "Circa annum 12–14"
   },
   "tooth:third-molar:mandibular": {
     "summary": "Dens serotinus mandibularis, forma situque valde varius.",
@@ -129,6 +129,6 @@
     "clinical": "Saepe retentus. Radices canali mandibulae proximae esse possunt, et nervus lingualis hic iuxta laminam lingualem decurrit. In Dental Scope hic dens approximatio derivata est (vide originem).",
     "roots": "Duae, saepe coalitae",
     "canals": "Varii",
-    "eruption": "Circa annum 17–21, si omnino erumpit"
+    "eruption": "Circa annum 17–30, si omnino erumpit"
   }
 }

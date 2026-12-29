@@ -49,7 +49,7 @@
     "clinical": "Den mesiobuckala roten innehåller ofta en andra kanal (MB2), som lätt missas vid rotbehandling. Rötterna ligger nära bihålans (sinus maxillaris) botten.",
     "roots": "Tre (mesiobuckal, distobuckal, palatinal)",
     "canals": "Tre eller fyra – en andra mesiobuckal kanal (MB2) finns ofta",
-    "eruption": "Cirka 6–7 år"
+    "eruption": "Cirka 5,5–7 år"
   },
   "tooth:second-molar:maxillary": {
     "summary": "En mindre molar bakom den första molaren, med tre rötter som ofta ligger närmare varandra.",
@@ -57,7 +57,7 @@
     "clinical": "Rötterna kan vara delvis sammanvuxna; förhållandet till bihålan i överkäken är kliniskt betydelsefullt.",
     "roots": "Oftast tre, ibland sammanvuxna",
     "canals": "Oftast tre",
-    "eruption": "Cirka 12–13 år"
+    "eruption": "Cirka 12–14 år"
   },
   "tooth:third-molar:maxillary": {
     "summary": "Visdomstanden – den sista tanden i tandbågen, med den mest varierande kron- och rotformen.",
@@ -65,7 +65,7 @@
     "clinical": "Ofta retinerad eller delvis erupterad; extraheras ofta. I Dental Scope är den här tanden en härledd approximation (se ursprung).",
     "roots": "Varierande, ofta sammanvuxna",
     "canals": "Varierande",
-    "eruption": "Cirka 17–21 år, om den alls erupterar"
+    "eruption": "Cirka 17–30 år, om den alls erupterar"
   },
   "tooth:central-incisor:mandibular": {
     "summary": "Den minsta tanden i den permanenta tandsättningen: en smal, symmetrisk incisiv med en enda rot som är mesiodistalt tillplattad.",
@@ -89,7 +89,7 @@
     "clinical": "Har ibland en tvådelad rot.",
     "roots": "En, ibland tvådelad",
     "canals": "Oftast en",
-    "eruption": "Cirka 9–10 år"
+    "eruption": "Cirka 9–11 år"
   },
   "tooth:first-premolar:mandibular": {
     "summary": "En premolar med en stor buckal kusp och en liten lingual kusp, vilket ger den ett hörntandslikt utseende.",
@@ -105,7 +105,7 @@
     "clinical": "Foramen mentale ligger ofta nära rotspetsarna på underkäkens premolarer – av betydelse vid kirurgi och bedövning.",
     "roots": "En",
     "canals": "Oftast en",
-    "eruption": "Cirka 11–12 år"
+    "eruption": "Cirka 11–13 år"
   },
   "tooth:first-molar:mandibular": {
     "summary": "Underkäkens största tand: fem kuspar på en bred krona och två väl åtskilda rötter, en mesial och en distal.",
@@ -113,7 +113,7 @@
     "clinical": "En av de tänder som oftast lagas och rotbehandlas. Den mesiala roten har typiskt två kanaler (mesiobuckal och mesiolingual); den distala roten en, ibland två.",
     "roots": "Två (mesial och distal)",
     "canals": "Oftast tre",
-    "eruption": "Cirka 6–7 år"
+    "eruption": "Cirka 5,5–7 år"
   },
   "tooth:second-molar:mandibular": {
     "summary": "En molar med fyra kuspar och två rötter som ofta ligger närmare varandra än hos den första molaren.",
@@ -121,7 +121,7 @@
     "clinical": "Rötterna kan konvergera eller växa samman; C-formade kanalsystem förekommer i vissa befolkningsgrupper.",
     "roots": "Två, ibland sammanvuxna",
     "canals": "Oftast tre",
-    "eruption": "Cirka 11–13 år"
+    "eruption": "Cirka 12–14 år"
   },
   "tooth:third-molar:mandibular": {
     "summary": "Underkäkens visdomstand, mycket varierande till form och läge.",
@@ -129,6 +129,6 @@
     "clinical": "Ofta retinerad. Rötterna kan ligga nära mandibularkanalen, och n. lingualis löper här nära den linguala kortikalisen. I Dental Scope är den här tanden en härledd approximation (se ursprung).",
     "roots": "Två, ofta sammanvuxna",
     "canals": "Varierande",
-    "eruption": "Cirka 17–21 år, om den alls erupterar"
+    "eruption": "Cirka 17–30 år, om den alls erupterar"
   }
 }

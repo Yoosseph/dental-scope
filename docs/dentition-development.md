@@ -45,6 +45,15 @@ teeth ivory. Showing unerupted teeth makes the jaws transparent.
 
 - [AAPD Dental Growth and Development, 2025](https://www.aapd.org/globalassets/media/policies_guidelines/r_dentalgrowth25.pdf):
   eruption ranges and approximate onset of permanent tooth calcification.
+  The adult `eruption` texts in `src/content/*/teeth.json` use the same ranges
+  (checked by `src/content/eruption.test.ts`).
+- [Šindelářová et al., 2017](https://pubmed.ncbi.nlm.nih.gov/29187175/): median
+  emergence ages in 1,370 Czech children, with medians from 12 other countries.
+  They show how populations differ from a single chart: medians for lower second
+  molars (10.5–12.4 years) lie mostly before the chart's 12–14.
+- [Ventä et al., 1999](https://pubmed.ncbi.nlm.nih.gov/10199489/) and
+  [Kruger et al., 2001](https://pubmed.ncbi.nlm.nih.gov/11505260/): third molars
+  that erupted between 18 and 26 years, a few after 26.
 - [StatPearls: Primary Dentition](https://www.ncbi.nlm.nih.gov/books/NBK573074/):
   primary tooth types and their anatomical relationships.
 - [StatPearls: Tooth Eruption](https://www.ncbi.nlm.nih.gov/books/NBK549878/):
